@@ -48,7 +48,7 @@
   {"slug":"innostream-phones-29","name":"Innostream","count":18},
   {"slug":"inq-phones-60","name":"iNQ","count":5},
   {"slug":"intex-phones-102","name":"Intex","count":15},
-  {"slug":"itel-phones-131","name":"itel","count":75},
+  {"slug":"itel-phones-131","name":"itel","count":76},
   {"slug":"jolla-phones-84","name":"Jolla","count":5},
   {"slug":"karbonn-phones-83","name":"Karbonn","count":60},
   {"slug":"kyocera-phones-17","name":"Kyocera","count":28},
@@ -102,7 +102,7 @@
   {"slug":"sony_ericsson-phones-19","name":"Sony Ericsson","count":188},
   {"slug":"spice-phones-68","name":"Spice","count":120},
   {"slug":"t_mobile-phones-55","name":"T-Mobile","count":69},
-  {"slug":"tcl-phones-123","name":"TCL","count":106},
+  {"slug":"tcl-phones-123","name":"TCL","count":107},
   {"slug":"tecno-phones-120","name":"Tecno","count":198},
   {"slug":"tel_me_-phones-21","name":"Tel.Me.","count":7},
   {"slug":"telit-phones-16","name":"Telit","count":30},
@@ -125,5 +125,5 @@
   {"slug":"yota-phones-99","name":"Yota","count":3},
   {"slug":"yu-phones-100","name":"YU","count":13},
   {"slug":"zeed-phones-137","name":"ZEED","count":11},
-  {"slug":"zte-phones-62","name":"ZTE","count":447}
+  {"slug":"zte-phones-62","name":"ZTE","count":448}
 ]
