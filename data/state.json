@@ -64,13 +64,19 @@
       "last_ok": "2026-11-27T05:01:59.713Z"
     },
     "nokia-phones-1": {
-      "last_attempt": "2026-12-01T06:48:57.731Z"
+      "last_attempt": "2026-12-02T04:22:51.378Z",
+      "ok_count": 599,
+      "last_ok": "2026-12-02T04:23:27.928Z"
     },
     "motorola-phones-4": {
-      "last_attempt": "2026-12-01T06:49:21.139Z"
+      "last_attempt": "2026-12-02T04:23:27.928Z",
+      "ok_count": 712,
+      "last_ok": "2026-12-02T04:24:15.948Z"
     },
     "oneplus-phones-95": {
-      "last_attempt": "2026-12-01T06:49:44.563Z"
+      "last_attempt": "2026-12-02T04:24:15.948Z",
+      "ok_count": 118,
+      "last_ok": "2026-12-02T04:24:27.942Z"
     },
     "google-phones-107": {
       "last_attempt": "2026-11-28T07:43:10.774Z",
@@ -78,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-11-28T07:43:16.790Z",
+      "last_attempt": "2026-12-02T04:24:27.942Z",
       "ok_count": 75,
       "last_ok": "2026-11-28T07:43:25.784Z"
     },
@@ -95,6 +101,12 @@
     },
     "jolla-phones-84": {
       "last_attempt": "2026-11-28T07:44:33.626Z"
+    },
+    "mwg-phones-56": {
+      "last_attempt": "2026-12-02T04:24:57.286Z"
+    },
+    "wnd-phones-51": {
+      "last_attempt": "2026-12-02T04:25:20.704Z"
     }
   }
 }
