@@ -84,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-02T04:24:27.942Z",
+      "last_attempt": "2026-12-03T04:55:27.092Z",
       "ok_count": 75,
       "last_ok": "2026-11-28T07:43:25.784Z"
     },
@@ -107,6 +107,12 @@
     },
     "wnd-phones-51": {
       "last_attempt": "2026-12-02T04:25:20.704Z"
+    },
+    "fairphone-phones-127": {
+      "last_attempt": "2026-12-03T04:55:50.488Z"
+    },
+    "tel_me_-phones-21": {
+      "last_attempt": "2026-12-03T04:56:13.935Z"
     }
   }
 }
