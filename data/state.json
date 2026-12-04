@@ -29,9 +29,9 @@
       "last_ok": "2026-11-27T05:00:23.761Z"
     },
     "oppo-phones-82": {
-      "last_attempt": "2026-11-25T09:48:55.503Z",
-      "ok_count": 436,
-      "last_ok": "2026-11-25T09:49:25.127Z"
+      "last_attempt": "2026-12-04T05:53:58.224Z",
+      "ok_count": 437,
+      "last_ok": "2026-12-04T05:54:26.034Z"
     },
     "realme-phones-118": {
       "last_attempt": "2026-11-25T09:49:25.127Z",
@@ -39,9 +39,9 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-11-25T09:49:46.124Z",
-      "ok_count": 636,
-      "last_ok": "2026-11-25T09:50:28.160Z"
+      "last_attempt": "2026-12-04T05:54:26.034Z",
+      "ok_count": 637,
+      "last_ok": "2026-12-04T05:55:07.988Z"
     },
     "honor-phones-121": {
       "last_attempt": "2026-11-27T05:00:23.761Z",
@@ -84,9 +84,9 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-03T04:55:27.092Z",
-      "ok_count": 75,
-      "last_ok": "2026-11-28T07:43:25.784Z"
+      "last_attempt": "2026-12-04T05:55:07.988Z",
+      "ok_count": 76,
+      "last_ok": "2026-12-04T05:55:16.974Z"
     },
     "lenovo-phones-73": {
       "last_attempt": "2026-11-28T07:43:25.784Z",
@@ -113,6 +113,40 @@
     },
     "tel_me_-phones-21": {
       "last_attempt": "2026-12-03T04:56:13.935Z"
+    },
+    "modu-phones-63": {
+      "last_attempt": "2026-12-04T05:55:16.974Z",
+      "ok_count": 8,
+      "last_ok": "2026-12-04T05:55:23.011Z"
+    },
+    "benefon-phones-15": {
+      "last_attempt": "2026-12-04T05:55:23.011Z",
+      "ok_count": 9,
+      "last_ok": "2026-12-04T05:55:28.984Z"
+    },
+    "leeco-phones-109": {
+      "last_attempt": "2026-12-04T05:55:28.984Z",
+      "ok_count": 9,
+      "last_ok": "2026-12-04T05:55:34.997Z"
+    },
+    "parla-phones-81": {
+      "last_attempt": "2026-12-04T05:55:34.997Z",
+      "ok_count": 10,
+      "last_ok": "2026-12-04T05:55:41.002Z"
+    },
+    "zeed-phones-137": {
+      "last_attempt": "2026-12-04T05:55:41.002Z",
+      "ok_count": 11,
+      "last_ok": "2026-12-04T05:55:47.008Z"
+    },
+    "mitac-phones-25": {
+      "last_attempt": "2026-12-04T05:55:47.008Z"
+    },
+    "yu-phones-100": {
+      "last_attempt": "2026-12-04T05:56:13.331Z"
+    },
+    "intex-phones-102": {
+      "last_attempt": "2026-12-04T05:56:36.670Z"
     }
   }
 }
