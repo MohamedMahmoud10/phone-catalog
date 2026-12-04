@@ -147,6 +147,90 @@
     },
     "intex-phones-102": {
       "last_attempt": "2026-12-04T05:56:36.670Z"
+    },
+    "nothing-phones-128": {
+      "last_attempt": "2026-12-04T14:43:39.358Z",
+      "ok_count": 16,
+      "last_ok": "2026-12-04T14:43:43.253Z"
+    },
+    "palm-phones-27": {
+      "last_attempt": "2026-12-04T14:43:43.253Z",
+      "ok_count": 17,
+      "last_ok": "2026-12-04T14:43:49.306Z"
+    },
+    "vertu-phones-39": {
+      "last_attempt": "2026-12-04T14:43:49.306Z",
+      "ok_count": 17,
+      "last_ok": "2026-12-04T14:43:55.237Z"
+    },
+    "innostream-phones-29": {
+      "last_attempt": "2026-12-04T14:43:55.237Z",
+      "ok_count": 18,
+      "last_ok": "2026-12-04T14:44:01.218Z"
+    },
+    "orange-phones-71": {
+      "last_attempt": "2026-12-04T14:44:01.218Z",
+      "ok_count": 19,
+      "last_ok": "2026-12-04T14:44:07.327Z"
+    },
+    "sendo-phones-18": {
+      "last_attempt": "2026-12-04T14:44:07.327Z",
+      "ok_count": 19,
+      "last_ok": "2026-12-04T14:44:13.241Z"
+    },
+    "qtek-phones-38": {
+      "last_attempt": "2026-12-04T14:44:13.241Z",
+      "ok_count": 21,
+      "last_ok": "2026-12-04T14:44:19.281Z"
+    },
+    "sonim-phones-54": {
+      "last_attempt": "2026-12-04T14:44:19.281Z",
+      "ok_count": 24,
+      "last_ok": "2026-12-04T14:44:25.232Z"
+    },
+    "mitsubishi-phones-8": {
+      "last_attempt": "2026-12-04T14:44:25.233Z",
+      "ok_count": 25,
+      "last_ok": "2026-12-04T14:44:31.217Z"
+    },
+    "sewon-phones-26": {
+      "last_attempt": "2026-12-04T14:44:31.218Z",
+      "ok_count": 25,
+      "last_ok": "2026-12-04T14:44:37.217Z"
+    },
+    "kyocera-phones-17": {
+      "last_attempt": "2026-12-04T14:44:37.217Z",
+      "ok_count": 28,
+      "last_ok": "2026-12-04T14:44:43.220Z"
+    },
+    "niu-phones-79": {
+      "last_attempt": "2026-12-04T14:44:43.220Z",
+      "ok_count": 30,
+      "last_ok": "2026-12-04T14:44:49.277Z"
+    },
+    "posh-phones-101": {
+      "last_attempt": "2026-12-04T14:44:49.277Z",
+      "ok_count": 30,
+      "last_ok": "2026-12-04T14:44:55.218Z"
+    },
+    "telit-phones-16": {
+      "last_attempt": "2026-12-04T14:44:55.218Z",
+      "ok_count": 30,
+      "last_ok": "2026-12-04T14:45:01.221Z"
+    },
+    "unnecto-phones-91": {
+      "last_attempt": "2026-12-04T14:45:01.221Z",
+      "ok_count": 30,
+      "last_ok": "2026-12-04T14:45:07.239Z"
+    },
+    "maxon-phones-14": {
+      "last_attempt": "2026-12-04T14:45:07.239Z"
+    },
+    "vk_mobile-phones-37": {
+      "last_attempt": "2026-12-04T14:45:33.560Z"
+    },
+    "microsoft-phones-64": {
+      "last_attempt": "2026-12-04T14:45:56.948Z"
     }
   }
 }
