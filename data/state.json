@@ -240,6 +240,70 @@
     },
     "oscal-phones-134": {
       "last_attempt": "2026-12-04T22:29:52.628Z"
+    },
+    "i_mobile-phones-52": {
+      "last_attempt": "2026-12-05T04:17:36.462Z",
+      "ok_count": 37,
+      "last_ok": "2026-12-05T04:17:40.260Z"
+    },
+    "hp-phones-41": {
+      "last_attempt": "2026-12-05T04:17:40.260Z",
+      "ok_count": 41,
+      "last_ok": "2026-12-05T04:17:46.261Z"
+    },
+    "maxwest-phones-87": {
+      "last_attempt": "2026-12-05T04:17:46.261Z",
+      "ok_count": 41,
+      "last_ok": "2026-12-05T04:17:52.405Z"
+    },
+    "o2-phones-30": {
+      "last_attempt": "2026-12-05T04:17:52.405Z",
+      "ok_count": 45,
+      "last_ok": "2026-12-05T04:17:58.264Z"
+    },
+    "prestigio-phones-86": {
+      "last_attempt": "2026-12-05T04:17:58.264Z",
+      "ok_count": 56,
+      "last_ok": "2026-12-05T04:18:07.266Z"
+    },
+    "karbonn-phones-83": {
+      "last_attempt": "2026-12-05T04:18:07.266Z",
+      "ok_count": 60,
+      "last_ok": "2026-12-05T04:18:16.240Z"
+    },
+    "icemobile-phones-69": {
+      "last_attempt": "2026-12-05T04:18:16.241Z",
+      "ok_count": 61,
+      "last_ok": "2026-12-05T04:18:25.248Z"
+    },
+    "t_mobile-phones-55": {
+      "last_attempt": "2026-12-05T04:18:25.248Z",
+      "ok_count": 69,
+      "last_ok": "2026-12-05T04:18:34.246Z"
+    },
+    "pantech-phones-32": {
+      "last_attempt": "2026-12-05T04:18:34.246Z",
+      "ok_count": 72,
+      "last_ok": "2026-12-05T04:18:43.244Z"
+    },
+    "nec-phones-12": {
+      "last_attempt": "2026-12-05T04:18:43.245Z",
+      "ok_count": 73,
+      "last_ok": "2026-12-05T04:18:52.233Z"
+    },
+    "xolo-phones-85": {
+      "last_attempt": "2026-12-05T04:18:52.233Z",
+      "ok_count": 81,
+      "last_ok": "2026-12-05T04:19:01.256Z"
+    },
+    "umidigi-phones-135": {
+      "last_attempt": "2026-12-05T04:19:01.256Z"
+    },
+    "sharp-phones-23": {
+      "last_attempt": "2026-12-05T04:19:30.619Z"
+    },
+    "meizu-phones-74": {
+      "last_attempt": "2026-12-05T04:19:54.041Z"
     }
   }
 }
