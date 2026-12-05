@@ -304,6 +304,55 @@
     },
     "meizu-phones-74": {
       "last_attempt": "2026-12-05T04:19:54.041Z"
+    },
+    "vodafone-phones-53": {
+      "last_attempt": "2026-12-05T14:16:55.880Z",
+      "ok_count": 87,
+      "last_ok": "2026-12-05T14:17:04.422Z"
+    },
+    "qmobile-phones-103": {
+      "last_attempt": "2026-12-05T14:17:04.422Z",
+      "ok_count": 90,
+      "last_ok": "2026-12-05T14:17:13.454Z"
+    },
+    "siemens-phones-3": {
+      "last_attempt": "2026-12-05T14:17:13.454Z",
+      "ok_count": 94,
+      "last_ok": "2026-12-05T14:17:22.435Z"
+    },
+    "wiko-phones-96": {
+      "last_attempt": "2026-12-05T14:17:22.435Z",
+      "ok_count": 103,
+      "last_ok": "2026-12-05T14:17:34.415Z"
+    },
+    "tcl-phones-123": {
+      "last_attempt": "2026-12-05T14:17:34.416Z",
+      "ok_count": 107,
+      "last_ok": "2026-12-05T14:17:46.411Z"
+    },
+    "plum-phones-72": {
+      "last_attempt": "2026-12-05T14:17:46.411Z",
+      "ok_count": 113,
+      "last_ok": "2026-12-05T14:17:58.426Z"
+    },
+    "yezz-phones-78": {
+      "last_attempt": "2026-12-05T14:17:58.426Z",
+      "ok_count": 113,
+      "last_ok": "2026-12-05T14:18:10.425Z"
+    },
+    "sagem-phones-13": {
+      "last_attempt": "2026-12-05T14:18:10.425Z",
+      "ok_count": 120,
+      "last_ok": "2026-12-05T14:18:22.426Z"
+    },
+    "spice-phones-68": {
+      "last_attempt": "2026-12-05T14:18:22.426Z"
+    },
+    "panasonic-phones-6": {
+      "last_attempt": "2026-12-05T14:18:45.787Z"
+    },
+    "oukitel-phones-132": {
+      "last_attempt": "2026-12-05T14:19:09.078Z"
     }
   }
 }
