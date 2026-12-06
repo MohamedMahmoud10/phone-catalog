@@ -1,10 +1,10 @@
 {
   "brands": {
     "thuraya-phones-49": {
-      "last_attempt": "2026-11-22T23:27:45.202Z"
+      "last_attempt": "2026-12-06T20:26:05.464Z"
     },
     "neonode-phones-22": {
-      "last_attempt": "2026-11-22T23:28:07.663Z"
+      "last_attempt": "2026-12-06T20:26:28.875Z"
     },
     "nvidia-phones-97": {
       "last_attempt": "2026-11-22T23:28:30.128Z"
@@ -380,6 +380,9 @@
     },
     "zte-phones-62": {
       "last_attempt": "2026-12-06T11:48:40.146Z"
+    },
+    "lg-phones-20": {
+      "last_attempt": "2026-12-06T20:25:42.161Z"
     }
   }
 }
