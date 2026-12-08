@@ -264,7 +264,7 @@ function colorsOf(detail) {
   return [];
 }
 
-async function syncColors() {
+async function syncColors(state) {
   const file = path.join(DATA, 'colors.json');
   const colors = await readJson(file, {});
   const files = existsSync(MODELS) ? (await readdir(MODELS)).sort() : [];
@@ -273,12 +273,19 @@ async function syncColors() {
     return i === -1 ? PRIORITY.length : i;
   };
   files.sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+  // A few models' detail pages 500 every time. Tried in plain order they sat
+  // at the head of the queue and tripped the 3-failures stop on every run, so
+  // nothing behind them was ever reached. Never-tried models go first; a model
+  // that failed goes behind them, oldest attempt first.
+  state.color_attempts ??= {};
+  const tried = state.color_attempts;
   const pending = [];
   for (const f of files) {
     for (const m of await readJson(path.join(MODELS, f), [])) {
       if (!(m.slug in colors)) pending.push(m.slug);
     }
   }
+  pending.sort((a, b) => (tried[a] ?? '').localeCompare(tried[b] ?? ''));
   console.log(`colors: ${Object.keys(colors).length} known, ${pending.length} pending`);
 
   let done = 0;
@@ -286,7 +293,11 @@ async function syncColors() {
     if (!canContinue() || done >= limit) break;
     const detail = await api(`/${slug}`);
     done++;
-    if (detail == null) continue;
+    if (detail == null) {
+      tried[slug] = now();
+      continue;
+    }
+    delete tried[slug];
     colors[slug] = colorsOf(detail);
     if (done % 100 === 0) await writeJson(file, colors);
   }
@@ -314,7 +325,7 @@ if (phase === 'colors' || phase === 'all') {
   failuresInARow = 0;
   phaseDeadline = Infinity;
   if (brandsStop) console.log(`brands phase stopped (${brandsStop}); running colors anyway`);
-  await syncColors();
+  await syncColors(state);
   if (!stopped && brandsStop) stopped = brandsStop;
 }
 
