@@ -69,6 +69,12 @@ const limit = args.limit ? Number(args.limit) : Infinity;
 const force = Boolean(args.force);
 const onlyBrand = args.brand || null;
 const deadline = Date.now() + Number(args['budget-min'] || 20) * 60_000;
+// In `--phase=all` the brands phase gets at most this much of the run, so the
+// colors phase always gets the rest. Before this, a handful of brands whose
+// pages always 500 (Tel.Me., Mitac, …) stopped every run inside the brands
+// phase, and colors — what the app actually shows — never ran at all.
+const BRANDS_SHARE_MIN = Number(args['brands-min'] || 5);
+let phaseDeadline = Infinity;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const now = () => new Date().toISOString();
@@ -78,7 +84,7 @@ let failuresInARow = 0;
 let stopped = null; // reason this run stopped early
 let changed = false; // did any data file change?
 
-const outOfTime = () => Date.now() > deadline;
+const outOfTime = () => Date.now() > Math.min(deadline, phaseDeadline);
 const canContinue = () => !stopped && !outOfTime();
 
 /** One GET with a single retry. Returns `data` or null — never throws. */
@@ -295,10 +301,22 @@ const state = await readJson(statePath, { brands: {} });
 state.brands ??= {};
 const started = Date.now();
 
-if (phase === 'brands' || phase === 'all') await syncBrands(state);
-// Colors only once the API has answered this run; after a stop there is no
-// point asking for detail pages.
-if ((phase === 'colors' || phase === 'all') && !stopped) await syncColors();
+if (phase === 'brands' || phase === 'all') {
+  if (phase === 'all') phaseDeadline = Date.now() + BRANDS_SHARE_MIN * 60_000;
+  await syncBrands(state);
+}
+if (phase === 'colors' || phase === 'all') {
+  // A stop in the brands phase is about *those* pages (often a few brands
+  // that always fail), not proof the API is down — so the colors phase starts
+  // with a clean slate and stops only on its own failures.
+  const brandsStop = stopped;
+  stopped = null;
+  failuresInARow = 0;
+  phaseDeadline = Infinity;
+  if (brandsStop) console.log(`brands phase stopped (${brandsStop}); running colors anyway`);
+  await syncColors();
+  if (!stopped && brandsStop) stopped = brandsStop;
+}
 
 await writeJson(statePath, state, { isData: false });
 
