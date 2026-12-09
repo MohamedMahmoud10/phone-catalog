@@ -236,10 +236,10 @@
       "last_attempt": "2026-12-09T00:45:41.212Z"
     },
     "toshiba-phones-44": {
-      "last_attempt": "2026-12-04T22:29:29.109Z"
+      "last_attempt": "2026-12-09T12:43:34.835Z"
     },
     "oscal-phones-134": {
-      "last_attempt": "2026-12-04T22:29:52.628Z"
+      "last_attempt": "2026-12-09T12:43:57.931Z"
     },
     "i_mobile-phones-52": {
       "last_attempt": "2026-12-05T04:17:36.462Z",
@@ -297,7 +297,7 @@
       "last_ok": "2026-12-05T04:19:01.256Z"
     },
     "umidigi-phones-135": {
-      "last_attempt": "2026-12-05T04:19:01.256Z"
+      "last_attempt": "2026-12-09T12:44:21.346Z"
     },
     "sharp-phones-23": {
       "last_attempt": "2026-12-05T04:19:30.619Z"
@@ -391,6 +391,9 @@
     "samsung_galaxy_a57_5g-14379": "2026-12-08T23:43:03.294Z",
     "samsung_galaxy_a37_5g-14378": "2026-12-09T00:46:28.042Z",
     "samsung_galaxy_m17e_5g-14534": "2026-12-09T00:46:51.455Z",
-    "samsung_galaxy_s26_ultra_5g-14320": "2026-12-09T00:47:23.503Z"
+    "samsung_galaxy_s26_ultra_5g-14320": "2026-12-09T00:47:23.503Z",
+    "samsung_galaxy_s26+_5g-14457": "2026-12-09T12:45:08.120Z",
+    "samsung_galaxy_s26_5g-14456": "2026-12-09T12:45:31.490Z",
+    "samsung_galaxy_f70e_5g-14459": "2026-12-09T12:45:54.854Z"
   }
 }
