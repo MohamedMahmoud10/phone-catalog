@@ -227,13 +227,13 @@
       "last_attempt": "2026-12-08T23:37:26.978Z"
     },
     "vk_mobile-phones-37": {
-      "last_attempt": "2026-12-04T14:45:33.560Z"
+      "last_attempt": "2026-12-09T00:44:54.873Z"
     },
     "microsoft-phones-64": {
-      "last_attempt": "2026-12-04T14:45:56.948Z"
+      "last_attempt": "2026-12-09T00:45:17.832Z"
     },
     "i_mate-phones-35": {
-      "last_attempt": "2026-12-04T22:29:05.706Z"
+      "last_attempt": "2026-12-09T00:45:41.212Z"
     },
     "toshiba-phones-44": {
       "last_attempt": "2026-12-04T22:29:29.109Z"
@@ -388,6 +388,9 @@
   "color_attempts": {
     "samsung_galaxy_m47_5g-14749": "2026-12-08T23:42:16.505Z",
     "samsung_galaxy_a27_5g-14606": "2026-12-08T23:42:39.889Z",
-    "samsung_galaxy_a57_5g-14379": "2026-12-08T23:43:03.294Z"
+    "samsung_galaxy_a57_5g-14379": "2026-12-08T23:43:03.294Z",
+    "samsung_galaxy_a37_5g-14378": "2026-12-09T00:46:28.042Z",
+    "samsung_galaxy_m17e_5g-14534": "2026-12-09T00:46:51.455Z",
+    "samsung_galaxy_s26_ultra_5g-14320": "2026-12-09T00:47:23.503Z"
   }
 }
