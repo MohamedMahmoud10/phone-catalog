@@ -24,14 +24,14 @@
       "last_ok": "2026-11-24T04:46:58.558Z"
     },
     "xiaomi-phones-80": {
-      "last_attempt": "2026-11-27T04:59:44.992Z",
-      "ok_count": 559,
-      "last_ok": "2026-11-27T05:00:23.761Z"
+      "last_attempt": "2026-12-10T04:06:45.574Z",
+      "ok_count": 560,
+      "last_ok": "2026-12-10T04:07:22.481Z"
     },
     "oppo-phones-82": {
-      "last_attempt": "2026-12-04T05:53:58.224Z",
-      "ok_count": 437,
-      "last_ok": "2026-12-04T05:54:26.034Z"
+      "last_attempt": "2026-12-10T04:07:22.481Z",
+      "ok_count": 438,
+      "last_ok": "2026-12-10T04:07:52.489Z"
     },
     "realme-phones-118": {
       "last_attempt": "2026-11-25T09:49:25.127Z",
@@ -39,9 +39,9 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-12-04T05:54:26.034Z",
-      "ok_count": 637,
-      "last_ok": "2026-12-04T05:55:07.988Z"
+      "last_attempt": "2026-12-10T04:07:52.489Z",
+      "ok_count": 639,
+      "last_ok": "2026-12-10T04:08:34.518Z"
     },
     "honor-phones-121": {
       "last_attempt": "2026-11-27T05:00:23.761Z",
@@ -84,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-04T05:55:07.988Z",
+      "last_attempt": "2026-12-10T04:08:34.518Z",
       "ok_count": 76,
       "last_ok": "2026-12-04T05:55:16.974Z"
     },
@@ -300,10 +300,10 @@
       "last_attempt": "2026-12-09T12:44:21.346Z"
     },
     "sharp-phones-23": {
-      "last_attempt": "2026-12-05T04:19:30.619Z"
+      "last_attempt": "2026-12-10T04:09:03.809Z"
     },
     "meizu-phones-74": {
-      "last_attempt": "2026-12-05T04:19:54.041Z"
+      "last_attempt": "2026-12-10T04:09:27.249Z"
     },
     "vodafone-phones-53": {
       "last_attempt": "2026-12-05T14:16:55.880Z",
@@ -394,6 +394,9 @@
     "samsung_galaxy_s26_ultra_5g-14320": "2026-12-09T00:47:23.503Z",
     "samsung_galaxy_s26+_5g-14457": "2026-12-09T12:45:08.120Z",
     "samsung_galaxy_s26_5g-14456": "2026-12-09T12:45:31.490Z",
-    "samsung_galaxy_f70e_5g-14459": "2026-12-09T12:45:54.854Z"
+    "samsung_galaxy_f70e_5g-14459": "2026-12-09T12:45:54.854Z",
+    "samsung_galaxy_a07_5g-14409": "2026-12-10T04:10:14.031Z",
+    "samsung_galaxy_z_trifold_5g-14292": "2026-12-10T04:10:37.614Z",
+    "samsung_galaxy_m17_5g-14221": "2026-12-10T04:11:01.014Z"
   }
 }
