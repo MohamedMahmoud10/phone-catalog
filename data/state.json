@@ -84,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-10T04:08:34.518Z",
+      "last_attempt": "2026-12-10T19:36:36.949Z",
       "ok_count": 76,
       "last_ok": "2026-12-04T05:55:16.974Z"
     },
@@ -346,10 +346,10 @@
       "last_ok": "2026-12-05T14:18:22.426Z"
     },
     "spice-phones-68": {
-      "last_attempt": "2026-12-05T14:18:22.426Z"
+      "last_attempt": "2026-12-10T19:37:00.406Z"
     },
     "panasonic-phones-6": {
-      "last_attempt": "2026-12-05T14:18:45.787Z"
+      "last_attempt": "2026-12-10T19:37:23.782Z"
     },
     "oukitel-phones-132": {
       "last_attempt": "2026-12-05T14:19:09.078Z"
@@ -397,6 +397,9 @@
     "samsung_galaxy_f70e_5g-14459": "2026-12-09T12:45:54.854Z",
     "samsung_galaxy_a07_5g-14409": "2026-12-10T04:10:14.031Z",
     "samsung_galaxy_z_trifold_5g-14292": "2026-12-10T04:10:37.614Z",
-    "samsung_galaxy_m17_5g-14221": "2026-12-10T04:11:01.014Z"
+    "samsung_galaxy_m17_5g-14221": "2026-12-10T04:11:01.014Z",
+    "samsung_galaxy_f07-14205": "2026-12-10T19:38:10.609Z",
+    "samsung_galaxy_m07-14100": "2026-12-10T19:38:33.942Z",
+    "samsung_galaxy_a17-14157": "2026-12-10T19:38:57.363Z"
   }
 }
