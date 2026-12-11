@@ -84,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-10T19:36:36.949Z",
+      "last_attempt": "2026-12-11T10:11:53.053Z",
       "ok_count": 76,
       "last_ok": "2026-12-04T05:55:16.974Z"
     },
@@ -352,10 +352,10 @@
       "last_attempt": "2026-12-10T19:37:23.782Z"
     },
     "oukitel-phones-132": {
-      "last_attempt": "2026-12-05T14:19:09.078Z"
+      "last_attempt": "2026-12-11T10:12:16.142Z"
     },
     "verykool-phones-70": {
-      "last_attempt": "2026-12-05T21:55:56.311Z"
+      "last_attempt": "2026-12-11T10:12:39.527Z"
     },
     "ulefone-phones-124": {
       "last_attempt": "2026-12-05T21:56:19.659Z"
@@ -400,6 +400,9 @@
     "samsung_galaxy_m17_5g-14221": "2026-12-10T04:11:01.014Z",
     "samsung_galaxy_f07-14205": "2026-12-10T19:38:10.609Z",
     "samsung_galaxy_m07-14100": "2026-12-10T19:38:33.942Z",
-    "samsung_galaxy_a17-14157": "2026-12-10T19:38:57.363Z"
+    "samsung_galaxy_a17-14157": "2026-12-10T19:38:57.363Z",
+    "samsung_galaxy_tab_a11+-14192": "2026-12-11T10:13:26.307Z",
+    "samsung_galaxy_tab_a11-14141": "2026-12-11T10:13:49.625Z",
+    "samsung_galaxy_f17_5g-14107": "2026-12-11T10:14:12.939Z"
   }
 }
