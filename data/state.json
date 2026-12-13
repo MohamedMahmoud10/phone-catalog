@@ -84,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-12T19:34:33.193Z",
+      "last_attempt": "2026-12-13T08:33:29.086Z",
       "ok_count": 76,
       "last_ok": "2026-12-04T05:55:16.974Z"
     },
@@ -370,10 +370,10 @@
       "last_attempt": "2026-12-12T19:35:19.957Z"
     },
     "philips-phones-11": {
-      "last_attempt": "2026-12-06T03:13:39.187Z"
+      "last_attempt": "2026-12-13T08:33:52.436Z"
     },
     "micromax-phones-66": {
-      "last_attempt": "2026-12-06T11:47:53.247Z"
+      "last_attempt": "2026-12-13T08:34:15.771Z"
     },
     "htc-phones-45": {
       "last_attempt": "2026-12-06T11:48:16.698Z"
@@ -409,6 +409,9 @@
     "samsung_galaxy_tab_s11_5g-14058": "2026-12-12T03:22:05.357Z",
     "samsung_galaxy_tab_s10_lite_5g-14059": "2026-12-12T19:36:06.883Z",
     "samsung_galaxy_a07-14066": "2026-12-12T19:36:30.304Z",
-    "samsung_galaxy_a17_5g-14041": "2026-12-12T19:36:53.775Z"
+    "samsung_galaxy_a17_5g-14041": "2026-12-12T19:36:53.775Z",
+    "samsung_galaxy_f36_5g-14009": "2026-12-13T08:35:02.558Z",
+    "samsung_galaxy_z_fold7-13826": "2026-12-13T08:35:25.953Z",
+    "samsung_galaxy_z_flip7-13712": "2026-12-13T08:35:49.308Z"
   }
 }
