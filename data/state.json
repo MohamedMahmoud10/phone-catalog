@@ -84,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-13T08:33:29.086Z",
+      "last_attempt": "2026-12-14T00:50:20.532Z",
       "ok_count": 76,
       "last_ok": "2026-12-04T05:55:16.974Z"
     },
@@ -376,10 +376,10 @@
       "last_attempt": "2026-12-13T08:34:15.771Z"
     },
     "htc-phones-45": {
-      "last_attempt": "2026-12-06T11:48:16.698Z"
+      "last_attempt": "2026-12-14T00:50:43.789Z"
     },
     "zte-phones-62": {
-      "last_attempt": "2026-12-06T11:48:40.146Z"
+      "last_attempt": "2026-12-14T00:51:07.181Z"
     },
     "lg-phones-20": {
       "last_attempt": "2026-12-06T20:25:42.161Z"
@@ -412,6 +412,9 @@
     "samsung_galaxy_a17_5g-14041": "2026-12-12T19:36:53.775Z",
     "samsung_galaxy_f36_5g-14009": "2026-12-13T08:35:02.558Z",
     "samsung_galaxy_z_fold7-13826": "2026-12-13T08:35:25.953Z",
-    "samsung_galaxy_z_flip7-13712": "2026-12-13T08:35:49.308Z"
+    "samsung_galaxy_z_flip7-13712": "2026-12-13T08:35:49.308Z",
+    "samsung_galaxy_z_flip7_fe_5g-13844": "2026-12-14T00:51:53.885Z",
+    "samsung_galaxy_watch8_classic-13998": "2026-12-14T00:52:17.267Z",
+    "samsung_galaxy_watch8-13997": "2026-12-14T00:52:40.672Z"
   }
 }
