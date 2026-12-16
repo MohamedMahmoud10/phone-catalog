@@ -4,7 +4,7 @@
       "last_attempt": "2026-12-15T12:39:53.073Z"
     },
     "neonode-phones-22": {
-      "last_attempt": "2026-12-06T20:26:28.875Z"
+      "last_attempt": "2026-12-16T06:32:47.307Z"
     },
     "nvidia-phones-97": {
       "last_attempt": "2026-12-07T02:30:49.747Z"
@@ -39,7 +39,7 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-12-15T12:39:06.259Z",
+      "last_attempt": "2026-12-16T06:32:00.586Z",
       "ok_count": 639,
       "last_ok": "2026-12-10T04:08:34.518Z"
     },
@@ -84,7 +84,7 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-15T12:39:29.560Z",
+      "last_attempt": "2026-12-16T06:32:23.837Z",
       "ok_count": 76,
       "last_ok": "2026-12-04T05:55:16.974Z"
     },
@@ -421,6 +421,9 @@
     "samsung_galaxy_f56_5g-13855": "2026-12-14T15:39:16.200Z",
     "samsung_galaxy_m56_5g-13801": "2026-12-15T12:40:40.053Z",
     "samsung_galaxy_xcover7_pro-13780": "2026-12-15T12:41:03.503Z",
-    "samsung_galaxy_tab_active5_pro-13790": "2026-12-15T12:41:26.986Z"
+    "samsung_galaxy_tab_active5_pro-13790": "2026-12-15T12:41:26.986Z",
+    "samsung_galaxy_tab_s10_fe+-13760": "2026-12-16T06:33:34.181Z",
+    "samsung_galaxy_tab_s10_fe-13761": "2026-12-16T06:33:57.648Z",
+    "samsung_galaxy_f16-13721": "2026-12-16T06:34:21.177Z"
   }
 }
