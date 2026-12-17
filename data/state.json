@@ -45,12 +45,12 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-12-17T05:44:47.610Z",
+      "last_attempt": "2026-12-17T12:55:00.046Z",
       "ok_count": 639,
       "last_ok": "2026-12-10T04:08:34.518Z"
     },
     "honor-phones-121": {
-      "last_attempt": "2026-12-17T05:45:10.815Z",
+      "last_attempt": "2026-12-17T12:55:23.359Z",
       "ok_count": 361,
       "last_ok": "2026-11-27T05:00:50.726Z"
     },
@@ -398,7 +398,7 @@
       "last_attempt": "2026-12-17T05:45:34.190Z"
     },
     "oukitel-phones-132": {
-      "last_attempt": "2026-12-11T10:12:16.142Z"
+      "last_attempt": "2026-12-17T12:55:46.866Z"
     },
     "verykool-phones-70": {
       "last_attempt": "2026-12-11T10:12:39.527Z"
@@ -484,6 +484,9 @@
     "samsung_galaxy_a06-13265": "2026-12-17T00:06:18.236Z",
     "samsung_galaxy_f14_4g-13247": "2026-12-17T05:46:20.964Z",
     "samsung_galaxy_z_fold6-13147": "2026-12-17T05:46:44.322Z",
-    "samsung_galaxy_z_flip6-13192": "2026-12-17T05:47:07.755Z"
+    "samsung_galaxy_z_flip6-13192": "2026-12-17T05:47:07.755Z",
+    "samsung_galaxy_watch_ultra-13127": "2026-12-17T12:56:33.575Z",
+    "samsung_galaxy_watch7-13128": "2026-12-17T12:56:56.918Z",
+    "samsung_galaxy_watch_fe-13112": "2026-12-17T12:57:20.220Z"
   }
 }
