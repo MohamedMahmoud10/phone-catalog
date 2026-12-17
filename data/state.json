@@ -10,13 +10,19 @@
       "last_attempt": "2026-12-16T17:57:17.716Z"
     },
     "yota-phones-99": {
-      "last_attempt": "2026-12-07T02:31:13.014Z"
+      "last_attempt": "2026-12-17T00:01:52.992Z",
+      "ok_count": 3,
+      "last_ok": "2026-12-17T00:01:59.043Z"
     },
     "at&t-phones-57": {
-      "last_attempt": "2026-12-07T02:31:36.458Z"
+      "last_attempt": "2026-12-17T00:01:59.043Z",
+      "ok_count": 4,
+      "last_ok": "2026-12-17T00:02:04.979Z"
     },
     "rugone-phones-136": {
-      "last_attempt": "2026-12-07T13:10:58.242Z"
+      "last_attempt": "2026-12-17T00:02:04.979Z",
+      "ok_count": 4,
+      "last_ok": "2026-12-17T00:02:10.968Z"
     },
     "samsung-phones-9": {
       "last_attempt": "2026-11-24T04:45:25.833Z",
@@ -39,12 +45,12 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-12-16T17:56:31.108Z",
+      "last_attempt": "2026-12-16T23:59:28.485Z",
       "ok_count": 639,
       "last_ok": "2026-12-10T04:08:34.518Z"
     },
     "honor-phones-121": {
-      "last_attempt": "2026-11-27T05:00:23.761Z",
+      "last_attempt": "2026-12-17T00:00:45.211Z",
       "ok_count": 361,
       "last_ok": "2026-11-27T05:00:50.726Z"
     },
@@ -84,9 +90,9 @@
       "last_ok": "2026-11-28T07:43:16.790Z"
     },
     "itel-phones-131": {
-      "last_attempt": "2026-12-16T17:56:54.435Z",
-      "ok_count": 76,
-      "last_ok": "2026-12-04T05:55:16.974Z"
+      "last_attempt": "2026-12-17T00:01:17.591Z",
+      "ok_count": 77,
+      "last_ok": "2026-12-17T00:01:47.094Z"
     },
     "lenovo-phones-73": {
       "last_attempt": "2026-11-28T07:43:25.784Z",
@@ -94,25 +100,39 @@
       "last_ok": "2026-11-28T07:43:46.828Z"
     },
     "xcute-phones-43": {
-      "last_attempt": "2026-12-07T13:11:21.691Z"
+      "last_attempt": "2026-12-17T00:02:10.968Z",
+      "ok_count": 4,
+      "last_ok": "2026-12-17T00:02:17.063Z"
     },
     "inq-phones-60": {
-      "last_attempt": "2026-12-07T13:11:45.110Z"
+      "last_attempt": "2026-12-17T00:02:17.063Z",
+      "ok_count": 5,
+      "last_ok": "2026-12-17T00:02:22.967Z"
     },
     "jolla-phones-84": {
-      "last_attempt": "2026-12-08T02:58:17.168Z"
+      "last_attempt": "2026-12-17T00:02:22.967Z",
+      "ok_count": 5,
+      "last_ok": "2026-12-17T00:02:29.005Z"
     },
     "mwg-phones-56": {
-      "last_attempt": "2026-12-08T02:58:40.396Z"
+      "last_attempt": "2026-12-17T00:02:29.005Z",
+      "ok_count": 5,
+      "last_ok": "2026-12-17T00:02:34.969Z"
     },
     "wnd-phones-51": {
-      "last_attempt": "2026-12-08T02:59:03.788Z"
+      "last_attempt": "2026-12-17T00:02:34.969Z",
+      "ok_count": 5,
+      "last_ok": "2026-12-17T00:02:40.968Z"
     },
     "fairphone-phones-127": {
-      "last_attempt": "2026-12-08T14:17:16.170Z"
+      "last_attempt": "2026-12-17T00:02:40.968Z",
+      "ok_count": 6,
+      "last_ok": "2026-12-17T00:02:46.975Z"
     },
     "tel_me_-phones-21": {
-      "last_attempt": "2026-12-08T14:17:39.513Z"
+      "last_attempt": "2026-12-17T00:02:46.975Z",
+      "ok_count": 7,
+      "last_ok": "2026-12-17T00:02:52.975Z"
     },
     "modu-phones-63": {
       "last_attempt": "2026-12-04T05:55:16.974Z",
@@ -140,13 +160,19 @@
       "last_ok": "2026-12-04T05:55:47.008Z"
     },
     "mitac-phones-25": {
-      "last_attempt": "2026-12-08T14:18:02.929Z"
+      "last_attempt": "2026-12-17T00:02:52.975Z",
+      "ok_count": 12,
+      "last_ok": "2026-12-17T00:02:58.994Z"
     },
     "yu-phones-100": {
-      "last_attempt": "2026-12-08T23:36:40.317Z"
+      "last_attempt": "2026-12-17T00:02:58.994Z",
+      "ok_count": 13,
+      "last_ok": "2026-12-17T00:03:04.969Z"
     },
     "intex-phones-102": {
-      "last_attempt": "2026-12-08T23:37:03.554Z"
+      "last_attempt": "2026-12-17T00:03:04.969Z",
+      "ok_count": 15,
+      "last_ok": "2026-12-17T00:03:10.975Z"
     },
     "nothing-phones-128": {
       "last_attempt": "2026-12-04T14:43:39.358Z",
@@ -224,22 +250,34 @@
       "last_ok": "2026-12-04T14:45:07.239Z"
     },
     "maxon-phones-14": {
-      "last_attempt": "2026-12-08T23:37:26.978Z"
+      "last_attempt": "2026-12-17T00:03:10.975Z",
+      "ok_count": 31,
+      "last_ok": "2026-12-17T00:03:16.977Z"
     },
     "vk_mobile-phones-37": {
-      "last_attempt": "2026-12-09T00:44:54.873Z"
+      "last_attempt": "2026-12-17T00:03:16.977Z",
+      "ok_count": 31,
+      "last_ok": "2026-12-17T00:03:22.973Z"
     },
     "microsoft-phones-64": {
-      "last_attempt": "2026-12-09T00:45:17.832Z"
+      "last_attempt": "2026-12-17T00:03:22.973Z",
+      "ok_count": 32,
+      "last_ok": "2026-12-17T00:03:29.020Z"
     },
     "i_mate-phones-35": {
-      "last_attempt": "2026-12-09T00:45:41.212Z"
+      "last_attempt": "2026-12-17T00:03:29.020Z",
+      "ok_count": 34,
+      "last_ok": "2026-12-17T00:03:34.976Z"
     },
     "toshiba-phones-44": {
-      "last_attempt": "2026-12-09T12:43:34.835Z"
+      "last_attempt": "2026-12-17T00:03:34.976Z",
+      "ok_count": 35,
+      "last_ok": "2026-12-17T00:03:41.121Z"
     },
     "oscal-phones-134": {
-      "last_attempt": "2026-12-09T12:43:57.931Z"
+      "last_attempt": "2026-12-17T00:03:41.121Z",
+      "ok_count": 37,
+      "last_ok": "2026-12-17T00:03:46.976Z"
     },
     "i_mobile-phones-52": {
       "last_attempt": "2026-12-05T04:17:36.462Z",
@@ -297,13 +335,19 @@
       "last_ok": "2026-12-05T04:19:01.256Z"
     },
     "umidigi-phones-135": {
-      "last_attempt": "2026-12-09T12:44:21.346Z"
+      "last_attempt": "2026-12-17T00:03:46.976Z",
+      "ok_count": 83,
+      "last_ok": "2026-12-17T00:03:55.977Z"
     },
     "sharp-phones-23": {
-      "last_attempt": "2026-12-10T04:09:03.809Z"
+      "last_attempt": "2026-12-17T00:03:55.977Z",
+      "ok_count": 84,
+      "last_ok": "2026-12-17T00:04:04.975Z"
     },
     "meizu-phones-74": {
-      "last_attempt": "2026-12-10T04:09:27.249Z"
+      "last_attempt": "2026-12-17T00:04:04.975Z",
+      "ok_count": 87,
+      "last_ok": "2026-12-17T00:04:14.035Z"
     },
     "vodafone-phones-53": {
       "last_attempt": "2026-12-05T14:16:55.880Z",
@@ -346,7 +390,9 @@
       "last_ok": "2026-12-05T14:18:22.426Z"
     },
     "spice-phones-68": {
-      "last_attempt": "2026-12-10T19:37:00.406Z"
+      "last_attempt": "2026-12-17T00:04:14.035Z",
+      "ok_count": 120,
+      "last_ok": "2026-12-17T00:04:25.981Z"
     },
     "panasonic-phones-6": {
       "last_attempt": "2026-12-10T19:37:23.782Z"
@@ -383,6 +429,11 @@
     },
     "lg-phones-20": {
       "last_attempt": "2026-12-14T15:37:42.409Z"
+    },
+    "hotwav-phones-138": {
+      "last_attempt": "2026-12-17T00:01:47.094Z",
+      "ok_count": 10,
+      "last_ok": "2026-12-17T00:01:52.992Z"
     }
   },
   "color_attempts": {
@@ -427,6 +478,9 @@
     "samsung_galaxy_f16-13721": "2026-12-16T06:34:21.177Z",
     "samsung_galaxy_a56-13603": "2026-12-16T17:58:04.755Z",
     "samsung_galaxy_a36-13497": "2026-12-16T17:58:28.261Z",
-    "samsung_galaxy_a26-13679": "2026-12-16T17:58:51.631Z"
+    "samsung_galaxy_a26-13679": "2026-12-16T17:58:51.631Z",
+    "samsung_galaxy_f05-13345": "2026-12-17T00:05:31.359Z",
+    "samsung_galaxy_m05-13327": "2026-12-17T00:05:54.790Z",
+    "samsung_galaxy_a06-13265": "2026-12-17T00:06:18.236Z"
   }
 }
