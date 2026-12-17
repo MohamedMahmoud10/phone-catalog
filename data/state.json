@@ -45,12 +45,12 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-12-17T18:23:57.999Z",
+      "last_attempt": "2026-12-17T22:47:04.098Z",
       "ok_count": 639,
       "last_ok": "2026-12-10T04:08:34.518Z"
     },
     "honor-phones-121": {
-      "last_attempt": "2026-12-17T18:24:21.502Z",
+      "last_attempt": "2026-12-17T22:47:27.422Z",
       "ok_count": 361,
       "last_ok": "2026-11-27T05:00:50.726Z"
     },
@@ -404,7 +404,7 @@
       "last_attempt": "2026-12-17T18:24:44.899Z"
     },
     "ulefone-phones-124": {
-      "last_attempt": "2026-12-12T03:20:08.523Z"
+      "last_attempt": "2026-12-17T22:47:50.876Z"
     },
     "sony-phones-7": {
       "last_attempt": "2026-12-12T03:20:31.902Z"
@@ -490,6 +490,9 @@
     "samsung_galaxy_watch_fe-13112": "2026-12-17T12:57:20.220Z",
     "samsung_galaxy_m35-13006": "2026-12-17T18:25:31.722Z",
     "samsung_galaxy_f55-12885": "2026-12-17T18:25:55.238Z",
-    "samsung_galaxy_c55-12945": "2026-12-17T18:26:18.621Z"
+    "samsung_galaxy_c55-12945": "2026-12-17T18:26:18.621Z",
+    "samsung_galaxy_m55-12896": "2026-12-17T22:48:37.709Z",
+    "samsung_galaxy_tab_s6_lite_(2024)-12897": "2026-12-17T22:49:01.195Z",
+    "samsung_galaxy_a55-12824": "2026-12-17T22:49:24.642Z"
   }
 }
