@@ -45,12 +45,12 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-12-18T15:01:50.929Z",
+      "last_attempt": "2026-12-18T19:44:28.413Z",
       "ok_count": 639,
       "last_ok": "2026-12-10T04:08:34.518Z"
     },
     "honor-phones-121": {
-      "last_attempt": "2026-12-18T15:02:14.276Z",
+      "last_attempt": "2026-12-18T19:44:51.808Z",
       "ok_count": 361,
       "last_ok": "2026-11-27T05:00:50.726Z"
     },
@@ -416,7 +416,7 @@
       "last_attempt": "2026-12-18T15:02:37.699Z"
     },
     "philips-phones-11": {
-      "last_attempt": "2026-12-13T08:33:52.436Z"
+      "last_attempt": "2026-12-18T19:45:15.199Z"
     },
     "micromax-phones-66": {
       "last_attempt": "2026-12-13T08:34:15.771Z"
@@ -502,6 +502,9 @@
     "samsung_galaxy_s24+-12772": "2026-12-18T08:18:34.257Z",
     "samsung_galaxy_s24-12773": "2026-12-18T15:03:24.553Z",
     "samsung_galaxy_xcover7-12784": "2026-12-18T15:03:47.870Z",
-    "samsung_galaxy_tab_active5-12785": "2026-12-18T15:04:11.302Z"
+    "samsung_galaxy_tab_active5-12785": "2026-12-18T15:04:11.302Z",
+    "samsung_galaxy_a25-12555": "2026-12-18T19:46:02.033Z",
+    "samsung_galaxy_a15_5g-12638": "2026-12-18T19:46:25.388Z",
+    "samsung_galaxy_a15-12637": "2026-12-18T19:46:48.795Z"
   }
 }
