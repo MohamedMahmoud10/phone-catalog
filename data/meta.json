@@ -2,8 +2,8 @@
   "source": "https://phone-specs-api.vercel.app",
   "brands": 128,
   "brands_with_models": 113,
-  "models": 11950,
+  "models": 11951,
   "models_with_colors_checked": 34,
-  "last_change": "2026-12-17T00:06:18.267Z",
-  "heartbeat": "2026-12-17T00:06:18.267Z"
+  "last_change": "2026-12-18T23:43:20.897Z",
+  "heartbeat": "2026-12-18T23:43:20.897Z"
 }

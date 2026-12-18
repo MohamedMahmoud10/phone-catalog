@@ -38,7 +38,7 @@
   {"slug":"haier-phones-33","name":"Haier","count":59},
   {"slug":"hmd-phones-133","name":"HMD","count":43},
   {"slug":"honor-phones-121","name":"Honor","count":362},
-  {"slug":"hotwav-phones-138","name":"Hotwav","count":10},
+  {"slug":"hotwav-phones-138","name":"Hotwav","count":20},
   {"slug":"hp-phones-41","name":"HP","count":41},
   {"slug":"htc-phones-45","name":"HTC","count":297},
   {"slug":"huawei-phones-58","name":"Huawei","count":560},
@@ -74,7 +74,7 @@
   {"slug":"nothing-phones-128","name":"Nothing","count":16},
   {"slug":"nvidia-phones-97","name":"Nvidia","count":3},
   {"slug":"o2-phones-30","name":"O2","count":45},
-  {"slug":"oneplus-phones-95","name":"OnePlus","count":118},
+  {"slug":"oneplus-phones-95","name":"OnePlus","count":120},
   {"slug":"oppo-phones-82","name":"Oppo","count":438},
   {"slug":"orange-phones-71","name":"Orange","count":19},
   {"slug":"oscal-phones-134","name":"Oscal","count":37},
@@ -120,11 +120,11 @@
   {"slug":"wiko-phones-96","name":"Wiko","count":103},
   {"slug":"wnd-phones-51","name":"WND","count":5},
   {"slug":"xcute-phones-43","name":"XCute","count":4},
-  {"slug":"xiaomi-phones-80","name":"Xiaomi","count":561},
+  {"slug":"xiaomi-phones-80","name":"Xiaomi","count":562},
   {"slug":"xolo-phones-85","name":"XOLO","count":81},
   {"slug":"yezz-phones-78","name":"Yezz","count":113},
   {"slug":"yota-phones-99","name":"Yota","count":3},
   {"slug":"yu-phones-100","name":"YU","count":13},
   {"slug":"zeed-phones-137","name":"ZEED","count":11},
-  {"slug":"zte-phones-62","name":"ZTE","count":448}
+  {"slug":"zte-phones-62","name":"ZTE","count":449}
 ]

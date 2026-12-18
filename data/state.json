@@ -30,9 +30,9 @@
       "last_ok": "2026-11-24T04:46:58.558Z"
     },
     "xiaomi-phones-80": {
-      "last_attempt": "2026-12-14T15:35:45.998Z",
-      "ok_count": 561,
-      "last_ok": "2026-12-14T15:36:22.650Z"
+      "last_attempt": "2026-12-18T23:39:50.169Z",
+      "ok_count": 562,
+      "last_ok": "2026-12-18T23:40:27.183Z"
     },
     "oppo-phones-82": {
       "last_attempt": "2026-12-10T04:07:22.481Z",
@@ -45,12 +45,12 @@
       "last_ok": "2026-11-25T09:49:46.124Z"
     },
     "vivo-phones-98": {
-      "last_attempt": "2026-12-18T19:44:28.413Z",
+      "last_attempt": "2026-12-18T23:40:27.183Z",
       "ok_count": 639,
       "last_ok": "2026-12-10T04:08:34.518Z"
     },
     "honor-phones-121": {
-      "last_attempt": "2026-12-18T19:44:51.808Z",
+      "last_attempt": "2026-12-18T23:41:23.582Z",
       "ok_count": 361,
       "last_ok": "2026-11-27T05:00:50.726Z"
     },
@@ -80,7 +80,7 @@
       "last_ok": "2026-12-02T04:24:15.948Z"
     },
     "oneplus-phones-95": {
-      "last_attempt": "2026-12-02T04:24:15.948Z",
+      "last_attempt": "2026-12-18T23:41:47.318Z",
       "ok_count": 118,
       "last_ok": "2026-12-02T04:24:27.942Z"
     },
@@ -505,6 +505,9 @@
     "samsung_galaxy_tab_active5-12785": "2026-12-18T15:04:11.302Z",
     "samsung_galaxy_a25-12555": "2026-12-18T19:46:02.033Z",
     "samsung_galaxy_a15_5g-12638": "2026-12-18T19:46:25.388Z",
-    "samsung_galaxy_a15-12637": "2026-12-18T19:46:48.795Z"
+    "samsung_galaxy_a15-12637": "2026-12-18T19:46:48.795Z",
+    "samsung_galaxy_tab_a9+-12617": "2026-12-18T23:42:33.986Z",
+    "samsung_galaxy_tab_a9-12616": "2026-12-18T23:42:57.418Z",
+    "samsung_galaxy_s23_fe-12520": "2026-12-18T23:43:20.873Z"
   }
 }
