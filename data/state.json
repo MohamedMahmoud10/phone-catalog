@@ -426,13 +426,13 @@
       "last_ok": "2026-12-19T05:06:22.541Z"
     },
     "lava-phones-94": {
-      "last_attempt": "2026-12-19T05:06:22.542Z"
+      "last_attempt": "2026-12-19T10:44:23.411Z"
     },
     "sony_ericsson-phones-19": {
-      "last_attempt": "2026-12-18T15:02:37.699Z"
+      "last_attempt": "2026-12-19T10:43:36.875Z"
     },
     "philips-phones-11": {
-      "last_attempt": "2026-12-18T19:45:15.199Z"
+      "last_attempt": "2026-12-19T10:44:00.043Z"
     },
     "micromax-phones-66": {
       "last_attempt": "2026-12-19T05:02:55.436Z",
@@ -535,6 +535,9 @@
     "samsung_galaxy_s23_fe-12520": "2026-12-18T23:43:20.873Z",
     "samsung_galaxy_tab_s9_fe+-12609": "2026-12-19T05:07:09.364Z",
     "samsung_galaxy_tab_s9_fe-12517": "2026-12-19T05:07:32.842Z",
-    "samsung_galaxy_a05s-12584": "2026-12-19T05:07:56.299Z"
+    "samsung_galaxy_a05s-12584": "2026-12-19T05:07:56.299Z",
+    "samsung_galaxy_a05-12583": "2026-12-19T10:45:10.124Z",
+    "samsung_galaxy_f34-12453": "2026-12-19T10:45:33.491Z",
+    "samsung_galaxy_z_fold5-12418": "2026-12-19T10:45:56.863Z"
   }
 }
