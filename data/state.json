@@ -56,9 +56,9 @@
       "last_ok": "2026-12-19T05:02:16.436Z"
     },
     "honor-phones-121": {
-      "last_attempt": "2026-12-19T05:02:16.437Z",
-      "ok_count": 362,
-      "last_ok": "2026-12-19T05:02:43.511Z"
+      "last_attempt": "2026-12-22T03:53:09.727Z",
+      "ok_count": 363,
+      "last_ok": "2026-12-22T03:53:34.795Z"
     },
     "huawei-phones-58": {
       "last_attempt": "2026-11-27T05:00:50.726Z",
@@ -461,9 +461,9 @@
       "last_ok": "2026-12-19T05:04:52.433Z"
     },
     "hotwav-phones-138": {
-      "last_attempt": "2026-12-19T05:05:10.436Z",
-      "ok_count": 20,
-      "last_ok": "2026-12-19T05:05:16.435Z"
+      "last_attempt": "2026-12-22T03:53:34.795Z",
+      "ok_count": 27,
+      "last_ok": "2026-12-22T03:53:40.784Z"
     }
   },
   "color_attempts": {
@@ -579,6 +579,9 @@
     "samsung_galaxy_m31s-10333": "2026-12-21T15:01:53.679Z",
     "samsung_galaxy_m01s-10335": "2026-12-21T22:35:56.660Z",
     "samsung_galaxy_m01_core-10316": "2026-12-21T22:36:20.030Z",
-    "samsung_galaxy_a01_core-10314": "2026-12-21T22:36:43.506Z"
+    "samsung_galaxy_a01_core-10314": "2026-12-21T22:36:43.506Z",
+    "samsung_galaxy_s20_5g-10044": "2026-12-22T03:55:07.018Z",
+    "samsung_galaxy_s20-10081": "2026-12-22T03:55:30.343Z",
+    "samsung_galaxy_z_flip-10054": "2026-12-22T03:55:53.727Z"
   }
 }
