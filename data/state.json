@@ -81,9 +81,9 @@
       "last_ok": "2026-12-02T04:23:27.928Z"
     },
     "motorola-phones-4": {
-      "last_attempt": "2026-12-02T04:23:27.928Z",
-      "ok_count": 712,
-      "last_ok": "2026-12-02T04:24:15.948Z"
+      "last_attempt": "2026-12-25T05:52:57.401Z",
+      "ok_count": 713,
+      "last_ok": "2026-12-25T05:53:43.427Z"
     },
     "oneplus-phones-95": {
       "last_attempt": "2026-12-19T05:02:43.511Z",
@@ -461,9 +461,9 @@
       "last_ok": "2026-12-19T05:04:52.433Z"
     },
     "hotwav-phones-138": {
-      "last_attempt": "2026-12-23T05:54:42.235Z",
-      "ok_count": 30,
-      "last_ok": "2026-12-23T05:54:48.249Z"
+      "last_attempt": "2026-12-25T05:53:43.427Z",
+      "ok_count": 39,
+      "last_ok": "2026-12-25T05:53:49.445Z"
     }
   },
   "color_attempts": {
@@ -615,6 +615,9 @@
     "samsung_galaxy_a50-9554": "2026-12-24T19:58:38.475Z",
     "samsung_galaxy_a40-9642": "2026-12-25T00:11:00.645Z",
     "samsung_galaxy_a30-9579": "2026-12-25T00:11:24.075Z",
-    "samsung_galaxy_a20e-9661": "2026-12-25T00:11:47.475Z"
+    "samsung_galaxy_a20e-9661": "2026-12-25T00:11:47.475Z",
+    "samsung_galaxy_j3_(2018)-8928": "2026-12-25T05:55:16.263Z",
+    "samsung_galaxy_a8_star_(a9_star)-9220": "2026-12-25T05:55:39.739Z",
+    "samsung_galaxy_s_light_luxury-9202": "2026-12-25T05:56:03.012Z"
   }
 }
