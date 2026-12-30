@@ -22,12 +22,14 @@
 //  Output (data/):
 //    brands.json            [{ slug, name, count }]
 //    models/<brand>.json    [{ slug, name, image }]   newest first
+//    index.json             [{ slug, name, models: [[slug, name, image], …] }]
+//                           every brand and model in one file, for the search
 //    colors.json            { "<model slug>": ["Black", …] }  ([] = none listed)
 //    meta.json              counts + timestamps
 //    state.json             the work queue's memory (last attempt per brand)
 //
 //  Usage:
-//    node scripts/sync.mjs [--phase=all|brands|colors] [--budget-min=20]
+//    node scripts/sync.mjs [--phase=all|brands|colors|index] [--budget-min=20]
 //                          [--limit=N] [--brand=apple-phones-48] [--force]
 //
 //  Never relax:
@@ -305,6 +307,20 @@ async function syncColors(state) {
   console.log(`colors: tried ${done} this run`);
 }
 
+// ── Search index ────────────────────────────────────────────────────────────
+
+/** Every brand and model in one file, built from the files already here. */
+async function writeIndex() {
+  const brands = await readJson(path.join(DATA, 'brands.json'), []);
+  const index = [];
+  for (const { slug, name } of brands) {
+    const models = await readJson(path.join(MODELS, `${slug}.json`), []);
+    if (models.length === 0) continue;
+    index.push({ slug, name, models: models.map((m) => [m.slug, m.name, m.image]) });
+  }
+  if (index.length > 0) await writeJson(path.join(DATA, 'index.json'), index);
+}
+
 // ── Main ────────────────────────────────────────────────────────────────────
 
 const statePath = path.join(DATA, 'state.json');
@@ -329,6 +345,7 @@ if (phase === 'colors' || phase === 'all') {
   if (!stopped && brandsStop) stopped = brandsStop;
 }
 
+await writeIndex();
 await writeJson(statePath, state, { isData: false });
 
 const brands = await readJson(path.join(DATA, 'brands.json'), []);

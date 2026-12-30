@@ -14,6 +14,7 @@ every 2 s, with backoff, on a schedule.
 |---|---|
 | `brands.json` | `[{ "slug", "name", "count" }]` |
 | `models/<brand slug>.json` | `[{ "slug", "name", "image" }]`, newest first |
+| `index.json` | `[{ "slug", "name", "models": [[slug, name, image], …] }]`: every brand and model in one file, for the app's search. Rebuilt from the files above on every run |
 | `colors.json` | `{ "<model slug>": ["Black", …] }` (`[]` = checked, none listed) |
 | `meta.json` | counts and last-sync timestamps |
 
